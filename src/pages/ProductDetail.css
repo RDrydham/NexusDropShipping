@@ -1,0 +1,62 @@
+.pd-page { padding-top: 100px; padding-bottom: 80px; }
+.pd-breadcrumb {
+  display: flex; gap: 8px; font-size: 13px; color: var(--text-secondary); margin-bottom: 32px;
+}
+.pd-breadcrumb a:hover { color: var(--accent); }
+.pd-main { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; margin-bottom: 60px; }
+.pd-image-main {
+  position: relative; border-radius: var(--radius); overflow: hidden; background: var(--bg-secondary);
+}
+.pd-image-main img { width: 100%; aspect-ratio: 1; object-fit: cover; }
+.pd-category {
+  font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 2px; color: var(--accent); margin-bottom: 8px;
+}
+.pd-title { font-family: var(--font-display); font-size: 32px; font-weight: 700; line-height: 1.2; margin-bottom: 16px; }
+.pd-rating-row { display: flex; align-items: center; gap: 8px; font-size: 14px; margin-bottom: 20px; flex-wrap: wrap; }
+.pd-reviews, .pd-sold { color: var(--text-secondary); }
+.pd-price-block { display: flex; align-items: baseline; gap: 14px; margin-bottom: 20px; flex-wrap: wrap; }
+.pd-price { font-family: var(--font-display); font-size: 36px; font-weight: 700; }
+.pd-original { font-size: 18px; color: var(--text-secondary); text-decoration: line-through; }
+.pd-save { font-size: 14px; font-weight: 600; color: #00d4aa; background: rgba(0,212,170,0.1); padding: 4px 12px; border-radius: 50px; }
+.pd-desc { font-size: 15px; line-height: 1.7; color: var(--text-secondary); margin-bottom: 24px; }
+.pd-specs {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 24px;
+  padding: 20px; background: var(--bg-glass); border: 1px solid var(--border); border-radius: var(--radius-sm);
+}
+.pd-spec { display: flex; justify-content: space-between; font-size: 13px; padding: 6px 0; }
+.pd-spec span { color: var(--text-secondary); }
+.pd-urgency { margin-bottom: 24px; }
+.pd-urgency-bar { height: 6px; background: var(--bg-glass); border-radius: 3px; overflow: hidden; margin-bottom: 8px; }
+.pd-urgency-bar div { height: 100%; background: linear-gradient(90deg, #ff4d6a, #ff8a4d); border-radius: 3px; }
+.pd-urgency p { font-size: 13px; color: #ff4d6a; }
+.pd-actions { display: flex; align-items: center; gap: 12px; margin-bottom: 24px; flex-wrap: wrap; }
+.pd-qty {
+  display: flex; align-items: center; gap: 0; border: 1px solid var(--border); border-radius: var(--radius-sm); overflow: hidden;
+}
+.pd-qty button { width: 40px; height: 44px; display: flex; align-items: center; justify-content: center; transition: all 0.2s; }
+.pd-qty button:hover { background: var(--bg-glass); }
+.pd-qty span { width: 40px; text-align: center; font-weight: 600; }
+.pd-add-btn { flex: 1; justify-content: center; }
+.pd-wish-btn, .pd-share-btn {
+  width: 44px; height: 44px; border-radius: var(--radius-sm); border: 1px solid var(--border);
+  display: flex; align-items: center; justify-content: center; transition: all 0.2s;
+}
+.pd-wish-btn:hover, .pd-wish-btn.active { border-color: #ff4d6a; color: #ff4d6a; }
+.pd-share-btn:hover { border-color: var(--accent); color: var(--accent); }
+.pd-guarantees { display: flex; gap: 24px; margin-bottom: 20px; font-size: 13px; color: var(--text-secondary); flex-wrap: wrap; }
+.pd-guarantees div { display: flex; align-items: center; gap: 6px; }
+.pd-guarantees svg { color: var(--accent); }
+.pd-supplier { display: flex; align-items: center; gap: 10px; padding: 14px 18px; font-size: 13px; color: var(--text-secondary); }
+.pd-supplier svg { color: var(--accent); }
+.pd-faq-section { max-width: 720px; margin-bottom: 40px; }
+.pd-faq { padding: 18px 22px; margin-bottom: 10px; cursor: pointer; transition: all 0.2s; }
+.pd-faq:hover { border-color: rgba(124,92,252,0.3); }
+.pd-faq-q { display: flex; justify-content: space-between; align-items: center; font-weight: 600; font-size: 15px; }
+.pd-faq-a { margin-top: 12px; font-size: 14px; line-height: 1.7; color: var(--text-secondary); }
+
+@media (max-width: 768px) {
+  .pd-main { grid-template-columns: 1fr; gap: 32px; }
+  .pd-title { font-size: 24px; }
+  .pd-price { font-size: 28px; }
+  .pd-specs { grid-template-columns: 1fr; }
+}
